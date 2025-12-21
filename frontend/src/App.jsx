@@ -7,7 +7,7 @@ import AllRooms from './pages/AllRooms';
 import RoomDetails from './pages/RoomDetails';
 import MyBooking from './pages/MyBooking';
 import HotelReg from './components/HotelReg';
-import Layout from './pages/hotelowner/Layout';
+import Layout from './pages/hotelOwner/Layout';
 import ListRoom from './pages/hotelOwner/ListRoom';
 import AddRoom from './pages/hotelOwner/AddRoom';
 import Dashboard from './pages/hotelOwner/Dashboard';
