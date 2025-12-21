@@ -18,6 +18,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;  
 app.use(cors());
 
+
 // middleware to parse JSON requests
 app.use(express.json());
 app.use(clerkMiddleware())
