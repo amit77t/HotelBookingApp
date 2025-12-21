@@ -1,5 +1,5 @@
 import stripe from "stripe";
-import Booking from "../models/Booking.js";
+import Booking from "../models/booking.js";
 
 // API to handle Stripe Webhooks
 export const stripeWebhooks = async (request, response) => {
