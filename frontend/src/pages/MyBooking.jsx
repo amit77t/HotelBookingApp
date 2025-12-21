@@ -104,7 +104,7 @@ const MyBooking = () => {
                     <div className='flex flex-col items-start justify-center pt-3'>
                         <div className='flex items-center gap-2'>
                             <div className={`w-3 h-3 rounded-full ${booking.isPaid ? 'bg-green-500' : 'bg-red-500'}`}></div>
-                            <p className={`text-green-500 text-sm ${booking.isPaid ? 'text-green-500' : 'text-red-500'}`}>
+                            <p className={`text-sm ${booking.isPaid ? 'text-green-500' : 'text-red-500'}`}>
 
                                 {booking.isPaid ? 'Paid' : 'Unpaid'}
                             </p>
