@@ -8,7 +8,8 @@ const Footer = () => {
                 <div className='max-w-80'>
                     <img src={assets.logo} alt="logo" className='mb-4 h-8 md:h-9 invert opacity-80' />
                     <p className='text-sm'>
-                        Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text
+                        Discover exceptional stays and unforgettable experiences with Serenova.
+From luxury hotels to cozy getaways, we bring you comfort, quality, and trust—wherever you travel.
                     </p>
                     <div className='flex items-center gap-3 mt-4'>
                         {/* Instagram */}
@@ -60,7 +61,7 @@ const Footer = () => {
             </div>
             <hr className='border-gray-300 mt-8' />
             <div className='flex flex-col md:flex-row gap-2 items-center justify-between py-5'>
-                <p>© {new Date().getFullYear()} QuickStay. All rights reserved.</p>
+                <p>© {new Date().getFullYear()} SereNova Created by Amit Chaurasia. All rights reserved.</p>
                 <ul className='flex items-center gap-4'>
                     <li><a href="#">Privacy</a></li>
                     <li><a href="#">Terms</a></li>

@@ -31,8 +31,8 @@ const Hero = () => {
     bg-[url("/src/assets/heroImage.png")] bg-no-repeat 
     bg-cover bg-center h-screen'>
       <p className='bg-[#49B9FF]/50 px-3.5 py-1 rounded-full mt-20'>The Ultimate Hotel Experience</p>
-      <h1 className='font-playfair text-2xl md:text-5xl md:text-[56px] md:leading-[56px] font-bold md:font-extrabold max-w-xl mt-4'>Discover Your Perfect Gateway Destinations</h1>
-      <p className='max-w-130 mt-2 text-sm md:text-base'>Unparalleled luxury and comfort await at the world's most iconic hotels.</p>
+      <h1 className='font-playfair text-2xl md:text-5xl md:text-[56px] md:leading-[56px] font-bold md:font-extrabold max-w-xl mt-4'>Where Your Perfect Stay Begins</h1>
+      <p className='max-w-130 mt-2 text-sm md:text-base'> Explore stunning destinations and enjoy world-class stays designed for unforgettable journeys.</p>
      <form onSubmit={onSearch} className='bg-white text-gray-500 rounded-lg px-6 py-4 mt-8 flex flex-col md:flex-row max-md:items-start gap-4 max-md:mx-auto'>
 
             <div>

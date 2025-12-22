@@ -150,7 +150,7 @@ const RoomDetails = () => {
 
             {/* Room price */}
 
-            <p className='text-2xl font-medium'>${room.pricePerNight}/night</p>
+            <p className='text-2xl font-medium'>₹{room.pricePerNight}/night</p>
 
         </div>
        {/* checkin form */}
@@ -198,12 +198,10 @@ const RoomDetails = () => {
        </div>
        
        <div className='max-w-3xl border-y border-gray-300 my-15 py-10 text-gray-500'>
-        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Debitis sapiente aliquid praesentium 
-            tenetur labore ab earum doloremque, optio, quasi aut dolor? Animi repellat est quas autem vel rem 
-           
-              cum nihil debitis minima? Soluta consequatur voluptatem ipsam? Ipsa quas corrupti nemo recusandae esse inventore ipsum
-               accusantium, odio impedit! Quaerat, perferendis? Explicabo, at voluptates quas maxime minus placeat numquam pariatur doloremque
-                ut laudantium voluptates aliquam labore commodi ducimus praesentium dolorum natus atque dignissimos cum nemo sequi molestias.</p>
+        <p>This spacious two-bedroom apartment provides a comfortable stay with an authentic city feel.
+Ground-floor accommodation is provided based on availability.
+
+The displayed price applies to two guests. For group bookings, please update the number of guests to see the accurate pricing.</p>
 
        </div>
   {/* posted hotel */}
